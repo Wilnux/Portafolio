@@ -184,7 +184,7 @@ export default function MyComponent() {
 
 ```bash
 # Clone the repository
-git clone https://github.com/Wilz0n/Portafolio.git
+git clone https://github.com/Wilnux/Portafolio.git
 cd Portafolio
 
 # Install dependencies
@@ -339,6 +339,6 @@ This project is open source and available for learning purposes. Feel free to us
 
 <div align="center">
 
-Made with ☕ by [Wilson](https://github.com/Wilz0n)
+Made with ☕ by [Wilson](https://github.com/Wilnux)
 
 </div>

@@ -1,0 +1,39 @@
+{
+  "blog": {
+    "title": "Blog",
+    "postedOn": "Publicado el",
+    "tag": "Etiqueta",
+    "empty": "Aún no hay publicaciones. ¡Próximamente!",
+    "postNotFound": "Publicación no encontrada.",
+    "posts": {
+      "about-me": {
+        "title": "Desarrollador Full Stack & AI-Assisted Engineer: quién soy y qué construyo",
+        "date": "Dic 15, 2026",
+        "tag": "Sobre mí",
+        "description": "Mi perfil profesional: desarrollo web moderno, integración de IA y automatización.",
+        "content": "Desarrollador Web Full Stack con más de 4 años de trayectoria combinando sólidas bases de ingeniería de software con la adopción e integración avanzada de Inteligencia Artificial (AI-Assisted Engineering).\n\nEspecializado en la arquitectura e implementación de ecosistemas modernos basados en Next.js, React, Astro y soluciones Headless en WordPress (desarrollo de plugins a medida y consumo/creación de APIs REST de alto rendimiento).\n\nPotencio el flujo de diseño e ingeniería de software mediante la sinergia entre Figma, Stitch y flujos generativos de IA, acelerando el prototipado e implementación de arquitecturas UI/UX para paneles administrativos y sistemas CRM altamente intuitivos.\n\nExperto en la orquestación e integración de MCP (Model Context Protocol) dentro de entornos IDE/agentes asistidos por IA, conectando contextos locales y herramientas de terceros para automatizar tareas complejas, optimizar la mantenibilidad del código y maximizar la velocidad de despliegue en el ciclo de vida del software (SDLC).\n\nCuento con amplia experiencia en automatización y WebOps (n8n / contenedorización en Docker), migraciones e integridad de bases de datos críticas, y el diseño de arquitecturas escalables para plataformas de comercio electrónico (Shopify / WooCommerce)."
+      },
+      "first-portfolio": {
+        "title": "Mi primer portafolio: código puro, sin IA",
+        "date": "Abr 2024",
+        "tag": "HTML / SCSS",
+        "description": "Cómo construí mi primer portafolio desde cero con HTML, SCSS y JavaScript, cuando todavía no programaba con IA.",
+        "content": "Este fue mi primer portafolio (PortafolioV4) y el punto de partida para mostrar mi trabajo como desarrollador web. Lo empecé en abril de 2024 y lo fui mejorando hasta septiembre de ese año.\n\nLo construí cuando todavía no existía la IA en mi forma de trabajar: fue código puro y duro, escrito línea por línea, leyendo documentación y resolviendo cada error por mi cuenta.\n\nEl stack fue HTML, CSS y JavaScript nativo, con los estilos organizados en SCSS bajo la metodología SMACSS. También incluí animaciones propias y sliders adaptados para móvil, todo hecho a mano.\n\nAhí mostraba mis proyectos de ese momento: trabajos de IDAT, un proyecto en React y varios sitios en WordPress como Mined World, Gianvictor, Equipo GEN y Future World Products.\n\nHoy lo veo como la base de todo lo que aprendí después: dominar HTML, CSS y JavaScript sin atajos es lo que me permite aprovechar mejor las herramientas de IA que uso ahora.\n\nPuedes verlo en vivo en https://portafolio-v4.vercel.app y revisar el código en https://github.com/Wilnux/PortafolioV4"
+      },
+      "idat-ecommerce": {
+        "title": "Mi primer e-commerce: examen final en IDAT",
+        "date": "Jul 2024",
+        "tag": "React",
+        "description": "El primer e-commerce que desarrollé, como proyecto final del curso de Front-End en IDAT, hecho completamente a mano.",
+        "content": "Este fue el primer e-commerce que desarrollé: un proyecto personal que a la vez fue mi examen final del curso de Desarrollador Front-End en IDAT, en julio de 2024. Lo trabajé en equipo junto a Kevin Gallego Gonzales.\n\nEs una tienda de comida en línea con menú por categorías, catálogo de platos, carrito de compras, página para realizar el pedido y formularios de registro e inicio de sesión.\n\nLo construí con React 18 y Vite, usando React Router para la navegación y Context API para manejar el estado global del carrito. Los estilos son CSS propio, separado por componente.\n\nIgual que mi primer portafolio, fue hardcode puro y duro: sin IA, componente por componente, aprendiendo a estructurar una aplicación de React real.\n\nPuedes verlo en vivo en https://idat-examen-final.vercel.app y revisar el código en https://github.com/Wilnux/Idat-Examen-Final"
+      },
+      "neovim-lazyvim": {
+        "title": "Mi configuración de Neovim con LazyVim (y Omarchy)",
+        "date": "Dic 2026",
+        "tag": "Neovim",
+        "description": "Mi configuración avanzada de Neovim organizada por ramas: desde la primera versión hasta la que uso hoy en Omarchy.",
+        "content": "Neovim es mi editor de todos los días y este repositorio guarda mi configuración. Cada etapa está separada en una rama de Git, así que puedes ver cómo fue evolucionando.\n\nRamas main y nvim-0.1: mi primera configuración armada desde cero en Lua, junto con Kitty y tmux. Incluye LSP, autocompletado, snippets propios para HTML, React y TypeScript, integración con Git, vista previa de imágenes y live server.\n\nRama lazyvim: mi configuración propia sobre LazyVim, con soporte para Angular, Astro y Tailwind, tema Gruvbox, snippets, dashboard e integración con GitHub, además de guías para configurar Kitty, tmux y Zsh.\n\nRama Omarchy-lazyvim: la configuración que uso hoy en Omarchy. Suma la recarga automática del tema de Omarchy, varios temas, Telescope, linting, renderizado de Markdown, vim-slime, transparencia y configuraciones para Ghostty y tmux.\n\nPuedes revisar cada rama en https://github.com/Wilnux/test-nvim"
+      }
+    }
+  }
+}

@@ -90,7 +90,7 @@ function Third_colum() {
 
       <article className="group text-[#E2E2E2] min-h-[200px] blur-effect border-2 border-[#8b7355] bg-[#252525] rounded-[24px] relative h-full col-span-2">
         <Link
-          href="https://github.com/Wilz0n"
+          href="https://github.com/Wilnux"
           target="_blank"
           className="background glow-container blur-effect relative circle block"
         >

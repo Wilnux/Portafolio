@@ -1,12 +1,17 @@
 {
   "portfolio": {
-    "title": "Soy Javier Bernal Acosta. Desarrollador Fullstack & Especialista en Automatización.",
-    "description": "Desarrollador Web Full Stack con más de 3 años de trayectoria combinando sólidas bases de ingeniería de software con la adopción e integración avanzada de Inteligencia Artificial (AI-Assisted Engineering). Especializado en la arquitectura e implementación de ecosistemas modernos basados en Next.js, React, Astro y soluciones Headless en WordPress (desarrollo de plugins a medida y consumo/expresiones de APIs REST de alto rendimiento). Potencio el flujo de diseño e ingeniería de software mediante la sinergia entre Figma, Stitch y flujos generativos de IA, acelerando el prototipado e implementación de arquitecturas UI/UX para paneles administrativos y sistemas CRM highly intuitivos. Experto en la orquestación e integración de MCP (Model Context Protocol) dentro de entornos IDE/agentes asistidos por IA, conectando contextos locales y herramientas de terceros para automatizar tareas complejas, optimizar la mantenibilidad del código y maximizar la velocidad de despliegue en el ciclo de vida del software (SDLC). Cuenta con amplia experiencia en automatización y WebOps (n8n / contenedorización en Docker), migraciones e integridad de bases de datos críticas, y el diseño de arquitecturas escalables para plataformas de comercio electrónico (Shopify / WooCommerce).",
+    "title": "Soy Javier Bernal Acosta. Desarrollador Full Stack | Automatización Web & Infraestructura | AI Engineer.",
+    "description": "Desarrollador Full Stack con más de 4 años creando aplicaciones web modernas con Next.js, React, Astro y WordPress Headless. Integro IA (MCP, agentes de IA) y automatización (n8n, Docker) para diseñar, construir y desplegar más rápido.",
+    "readMore": "Leer mi perfil completo",
     "work": "Trabajo",
     "workDescription": "Actualmente trabajo como desarrollador Fullstack",
     "portfolioButton": "Portafolio",
     "extraData": "Datos adicionales",
-    "extraDataList": ["- Perú", "- 23 años", "- nro: +51 922-094-521"],
+    "extraDataList": [
+      "- Perú",
+      "- 23 años",
+      "- nro: +51 922-094-521"
+    ],
     "cvLink": "/documents/Javier-Bernal-Acosta-ES.pdf"
   },
   "skills": {

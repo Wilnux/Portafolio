@@ -1,11 +1,12 @@
 {
   "home": {
     "greeting": "Hello!",
-    "description": "Fullstack Developer & Automation Specialist high-performance digital solutions.",
+    "description": "Full Stack & Web Automation & Infrastructure | AI-Engineer",
     "education": "Education",
     "portfolio": "My portfolio",
     "portfolioSubtitle": "More information about me",
     "projectsInServices": "Projects in Services",
-    "projectsSubtitle": "Projects in progress for deployment"
+    "projectsSubtitle": "Projects in progress for deployment",
+    "logbook": "Logbook"
   }
 }

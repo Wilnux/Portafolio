@@ -12,7 +12,7 @@ function Frist_colum() {
       <article className="group text-[#E2E2E2] min-h-[200px] blur-effect border-2 border-[#8b7355] rounded-[24px] bg-[#252525] relative h-full circle col-span-5">
         <div className="px-8 py-4 flex gap-x-4 items-center justify-center h-full">
           <img
-            src="/img/profile-pixel.avif"
+            src="/img/J-B-C.avif"
             alt="profile-photo"
             className="rounded-full aspect-square w-35 border-4 border-[#8b7355]"
           />
@@ -28,13 +28,13 @@ function Frist_colum() {
       </article>
       <article className="group text-[#E2E2E2] min-h-[200px] blur-effect border-2 border-[#8b7355] rounded-[24px] bg-[#252525] relative h-full  circle row col-span-3">
         <Link
-          href="/education"
+          href="/logbook"
           className="flex flex-col p-6 hover:text-white text-4xl h-full"
         >
           <div className="w-full flex justify-end">
             <img
               src="/img/icons/icons-profile/taza-icon.avif"
-              alt="education-icon"
+              alt="logbook-icon"
               className="absolute right-0 top-0"
               width={120}
             />
@@ -42,7 +42,7 @@ function Frist_colum() {
 
           <div className="flex-1 flex items-end">
             <div className="flex gap-x-2 items-center">
-              <p>{t.home.education}</p>
+              <p>{t.home.logbook}</p>
               <div className="text-[#E2E2E2] stroke-[#0F0512] group-hover:stroke-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform pt-2">
                 <svg
                   width="24"

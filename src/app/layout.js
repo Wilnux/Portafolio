@@ -22,6 +22,10 @@ const pixelify = Pixelify_Sans({
 export const metadata = {
   title: "Portafolio",
   description: "New Portafolio",
+  icons: {
+    icon: { url: "/img/profile-pixel-circle.png", type: "image/png" },
+    apple: "/img/profile-pixel-circle.png",
+  },
 };
 
 export default function RootLayout({ children }) {

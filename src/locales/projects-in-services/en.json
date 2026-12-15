@@ -5,15 +5,31 @@
       "title": "High-Performance Web & Automation Solutions",
       "description": "I develop fast, scalable digital ecosystems using Next.js and Astro, integrated with intelligent n8n workflows to automate business processes. My focus is on creating high-conversion interfaces while eliminating manual tasks through API integrations and cloud infrastructure.",
       "subdescription": "Utilizing Atomic Design with Tailwind CSS and secure Docker deployments, I ensure your platform is not only modern and responsive but also robust and autonomous. From Cloudflare security hardening to custom server management via Linux terminal, I build the engine that drives your business growth.",
-      "tags": ["Fullstack Architecture", "High-Speed SEO", "UI/UX Engineering", "Scalable Systems"],
-      "bottomTags": ["Cloud Ops & Docker", "n8n Automation"]
+      "tags": [
+        "Fullstack Architecture",
+        "High-Speed SEO",
+        "UI/UX Engineering",
+        "Scalable Systems"
+      ],
+      "bottomTags": [
+        "Cloud Ops & Docker",
+        "n8n Automation"
+      ]
     },
     "section2": {
       "title": "Enterprise CMS Architecture & Web Operations",
       "description": "I architect high-performance, scalable WordPress and Shopify Plus ecosystems designed for mission-critical business operations. My approach goes beyond standard development; I engineering custom themes and headless architectures that prioritize extreme loading speeds, SEO-ready structures, and long-term scalability.",
       "subdescription": "I specialize in the full lifecycle of a digital asset: from advanced MySQL/MariaDB optimization and Git/GitHub version control to secure deployments in Docker environments. Leveraging deep Linux (Arch/Ubuntu) expertise and terminal-based workflows, I provide proactive server-side stability, Cloudflare (WAF/DNS) hardening, and specialized Malware Removal services to ensure your platform remains resilient against any threat.",
-      "tags": ["Enterprise CMS", "Headless & UI Design", "API & Plugin Engineering", "Data Management"],
-      "bottomTags": ["Web Ops & Docker", "WAF & Malware Defense"]
+      "tags": [
+        "Enterprise CMS",
+        "Headless & UI Design",
+        "API & Plugin Engineering",
+        "Data Management"
+      ],
+      "bottomTags": [
+        "Web Ops & Docker",
+        "WAF & Malware Defense"
+      ]
     }
   },
   "projects": {
@@ -41,6 +57,18 @@
   "jobs": {
     "title": "Jobs",
     "items": [
+      {
+        "title": "Perspecta",
+        "description": "Website for Perspecta, a professional specialization platform for industrial engineering (civil & structural, piping, static equipment, machinery and asset integrity), developed in WordPress."
+      },
+      {
+        "title": "Perspecta - Virtual Classroom",
+        "description": "Virtual classroom for Perspecta students: login, registration with admin approval, recorded classes, downloadable materials and progress tracking, developed in WordPress with a custom theme."
+      },
+      {
+        "title": "La Cueva Corporación",
+        "description": "Corporate website for La Cueva Corporación developed and configured in WordPress, including landing pages, WooCommerce, custom plugins and pages for live streaming."
+      },
       {
         "title": "Mined-World",
         "description": "Page developed within the work to display information about it (blog)."

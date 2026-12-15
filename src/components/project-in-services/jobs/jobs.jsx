@@ -7,7 +7,11 @@ import { useLanguage } from "@/context/LanguageContext";
 export default function Jobs() {
   const { t } = useLanguage();
 
+  // El orden debe coincidir con jobs.items en src/locales/projects-in-services/{en,es}.json
   const jobImages = [
+    "/img/project-in-services/jobs/Perspectalatam.avif",
+    "/img/project-in-services/jobs/Aula-Perspectalatam.avif",
+    "/img/project-in-services/jobs/Cuevacorporacion.avif",
     "/img/project-in-services/jobs/Job-Mined-World.avif",
     "/img/project-in-services/jobs/Job-GV.avif",
     "/img/project-in-services/jobs/Job-FWP.avif",
@@ -19,6 +23,9 @@ export default function Jobs() {
   ];
 
   const jobLinks = [
+    [{ href: "https://perspectalatam.com/", label: "View", icon: FaExternalLinkAlt }],
+    [{ href: "https://aula.perspectalatam.com/aula-login/", label: "View", icon: FaExternalLinkAlt }],
+    [{ href: "https://cuevacorporacion.com/", label: "View", icon: FaExternalLinkAlt }],
     [{ href: "https://mined.world/", label: "View", icon: FaExternalLinkAlt }],
     [{ href: "https://gianvictorcueva.com/", label: "View", icon: FaExternalLinkAlt }],
     [{ href: "https://futureworldproducts.com/", label: "View", icon: FaExternalLinkAlt }],
