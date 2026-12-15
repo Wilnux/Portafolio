@@ -5,15 +5,31 @@
       "title": "Soluciones Web de Alto Rendimiento & Automatización",
       "description": "Desarrollo ecosistemas digitales rápidos y escalables usando Next.js y Astro, integrados con flujos de trabajo inteligentes de n8n para automatizar procesos empresariales. Mi enfoque es crear interfaces de alta conversión mientras elimino tareas manuales mediante integraciones API e infraestructura cloud.",
       "subdescription": "Utilizando Atomic Design con Tailwind CSS y despliegues seguros con Docker, aseguro que tu plataforma no solo sea moderna y responsive, sino también robusta y autónoma. Desde el hardening de seguridad con Cloudflare hasta la gestión personalizada de servidores vía terminal Linux, construyo el motor que impulsa el crecimiento de tu negocio.",
-      "tags": ["Arquitectura Fullstack", "SEO de Alta Velocidad", "Ingeniería UI/UX", "Sistemas Escalables"],
-      "bottomTags": ["Cloud Ops & Docker", "Automatización n8n"]
+      "tags": [
+        "Arquitectura Fullstack",
+        "SEO de Alta Velocidad",
+        "Ingeniería UI/UX",
+        "Sistemas Escalables"
+      ],
+      "bottomTags": [
+        "Cloud Ops & Docker",
+        "Automatización n8n"
+      ]
     },
     "section2": {
       "title": "Arquitectura CMS Empresarial & Operaciones Web",
       "description": "Diseño ecosistemas WordPress y Shopify Plus de alto rendimiento y escalables, diseñados para operaciones empresariales de misión crítica. Mi enfoque va más allá del desarrollo estándar; diseño temas personalizados y arquitecturas headless que priorizan velocidades de carga extremas, estructuras listas para SEO y escalabilidad a largo plazo.",
       "subdescription": "Me especializo en el ciclo de vida completo de un activo digital: desde la optimización avanzada de MySQL/MariaDB y control de versiones con Git/GitHub hasta despliegues seguros en entornos Docker. Aprovechando mi profunda experiencia en Linux (Arch/Ubuntu) y flujos de trabajo basados en terminal, proporciono estabilidad proactiva del servidor, hardening de Cloudflare (WAF/DNS) y servicios especializados de eliminación de Malware para asegurar que tu plataforma permanezca resiliente ante cualquier amenaza.",
-      "tags": ["CMS Empresarial", "Headless & Diseño UI", "Ingeniería API & Plugins", "Gestión de Datos"],
-      "bottomTags": ["Web Ops & Docker", "WAF & Defensa Malware"]
+      "tags": [
+        "CMS Empresarial",
+        "Headless & Diseño UI",
+        "Ingeniería API & Plugins",
+        "Gestión de Datos"
+      ],
+      "bottomTags": [
+        "Web Ops & Docker",
+        "WAF & Defensa Malware"
+      ]
     }
   },
   "projects": {
@@ -41,6 +57,18 @@
   "jobs": {
     "title": "Trabajos",
     "items": [
+      {
+        "title": "Perspecta",
+        "description": "Sitio web de Perspecta, plataforma de especialización profesional en ingeniería industrial (civil y estructural, piping, equipos estáticos, maquinaria e integridad de activos), desarrollado en WordPress."
+      },
+      {
+        "title": "Perspecta - Aula Virtual",
+        "description": "Aula virtual para los alumnos de Perspecta: inicio de sesión, registro con aprobación del administrador, clases grabadas, materiales descargables y seguimiento del progreso, desarrollada en WordPress con un tema personalizado."
+      },
+      {
+        "title": "La Cueva Corporación",
+        "description": "Sitio web corporativo de La Cueva Corporación desarrollado y configurado en WordPress, incluyendo landing pages, WooCommerce, plugins personalizados y páginas para transmisiones en vivo."
+      },
       {
         "title": "Mined-World",
         "description": "Página desarrollada dentro del trabajo para mostrar información sobre el mismo (blog)."

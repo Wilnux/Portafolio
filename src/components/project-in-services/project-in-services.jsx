@@ -7,8 +7,8 @@ export default function Project_in_Services() {
   return (
     <>
       <PageNavigation
-        currentPage="education"
-        showOnPages={["home", "services", "education"]}
+        currentPage="logbook"
+        showOnPages={["home", "services", "logbook"]}
       />
       <main className="max-w-7xl mx-auto px-6 space-y-20 pb-20 pt-5">
         <Services />

@@ -14,7 +14,7 @@ import {
 import { useLanguage } from "@/context/LanguageContext";
 
 export function PageNavigation({
-  showOnPages = ["home", "services", "education"],
+  showOnPages = ["home", "services", "logbook"],
 }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -28,7 +28,7 @@ export function PageNavigation({
       icon: FaBriefcase,
       href: "/projects-in-services",
     },
-    { name: "education", label: t.navigation.education, icon: FaBook, href: "/education" },
+    { name: "logbook", label: t.navigation.logbook, icon: FaBook, href: "/logbook" },
   ];
 
   const filteredNavItems = navItems.filter((item) =>

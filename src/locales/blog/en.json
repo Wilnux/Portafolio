@@ -1,0 +1,39 @@
+{
+  "blog": {
+    "title": "Blog",
+    "postedOn": "Posted on",
+    "tag": "Tag",
+    "empty": "No posts yet. Coming soon!",
+    "postNotFound": "Post not found.",
+    "posts": {
+      "about-me": {
+        "title": "Full Stack Developer & AI-Assisted Engineer: who I am and what I build",
+        "date": "Dec 15, 2026",
+        "tag": "About me",
+        "description": "My professional profile: modern web development, AI integration and automation.",
+        "content": "Full Stack Web Developer with over 4 years of experience combining strong software engineering foundations with advanced adoption and integration of Artificial Intelligence (AI-Assisted Engineering).\n\nSpecialized in the architecture and implementation of modern ecosystems built with Next.js, React, Astro, and Headless WordPress solutions (custom plugin development and high-performance REST API consumption/creation).\n\nEnhancing the design and software engineering lifecycle through the synergy of Figma, Stitch, and generative AI workflows, accelerating prototyping and implementation of UI/UX architectures for intuitive admin panels and CRM systems.\n\nExpert in orchestrating and integrating MCP (Model Context Protocol) within IDEs/AI agents, connecting local contexts and third-party tools to automate complex tasks, optimize code maintainability, and maximize deployment velocity across the Software Development Life Cycle (SDLC).\n\nExtensive background in process automation and WebOps (n8n / Docker containerization), critical database migrations, and designing scalable e-commerce architectures (Shopify / WooCommerce)."
+      },
+      "first-portfolio": {
+        "title": "My first portfolio: pure code, no AI",
+        "date": "Apr 2024",
+        "tag": "HTML / SCSS",
+        "description": "How I built my first portfolio from scratch with HTML, SCSS and JavaScript, back when I didn't code with AI yet.",
+        "content": "This was my first portfolio (PortafolioV4) and the starting point to showcase my work as a web developer. I started it in April 2024 and kept improving it until September of that year.\n\nI built it before AI was part of my workflow: it was pure, hard code, written line by line, reading documentation and solving every bug on my own.\n\nThe stack was plain HTML, CSS and JavaScript, with styles organized in SCSS following the SMACSS methodology. I also added my own animations and mobile-friendly sliders, all handmade.\n\nIt showcased my projects at the time: IDAT assignments, a React project and several WordPress sites such as Mined World, Gianvictor, Equipo GEN and Future World Products.\n\nToday I see it as the foundation of everything I learned afterwards: mastering HTML, CSS and JavaScript without shortcuts is what lets me get the most out of the AI tools I use now.\n\nYou can see it live at https://portafolio-v4.vercel.app and check the code at https://github.com/Wilnux/PortafolioV4"
+      },
+      "idat-ecommerce": {
+        "title": "My first e-commerce: final exam at IDAT",
+        "date": "Jul 2024",
+        "tag": "React",
+        "description": "The first e-commerce I built, as the final project of the Front-End course at IDAT, entirely handcoded.",
+        "content": "This was the first e-commerce I built: a personal project that was also my final exam for the Front-End Developer course at IDAT, in July 2024. I built it as a team together with Kevin Gallego Gonzales.\n\nIt's an online food store with a category menu, a dish catalog, a shopping cart, an order page and sign-up / sign-in forms.\n\nI built it with React 18 and Vite, using React Router for navigation and the Context API to manage the cart's global state. Styles are custom CSS, split by component.\n\nJust like my first portfolio, it was pure hardcode: no AI, component by component, learning how to structure a real React application.\n\nYou can see it live at https://idat-examen-final.vercel.app and check the code at https://github.com/Wilnux/Idat-Examen-Final"
+      },
+      "neovim-lazyvim": {
+        "title": "My Neovim setup with LazyVim (and Omarchy)",
+        "date": "Dec 2026",
+        "tag": "Neovim",
+        "description": "My advanced Neovim configuration organized by branches: from the first version to the one I use today on Omarchy.",
+        "content": "Neovim is my everyday editor and this repository holds my configuration. Each stage lives in its own Git branch, so you can follow how it evolved.\n\nBranches main and nvim-0.1: my first configuration built from scratch in Lua, together with Kitty and tmux. It includes LSP, autocompletion, custom snippets for HTML, React and TypeScript, Git integration, image preview and live server.\n\nBranch lazyvim: my own setup on top of LazyVim, with support for Angular, Astro and Tailwind, the Gruvbox theme, snippets, a dashboard and GitHub integration, plus guides to configure Kitty, tmux and Zsh.\n\nBranch Omarchy-lazyvim: the configuration I use today on Omarchy. It adds Omarchy theme hot-reload, multiple themes, Telescope, linting, Markdown rendering, vim-slime, transparency and configs for Ghostty and tmux.\n\nYou can browse every branch at https://github.com/Wilnux/test-nvim"
+      }
+    }
+  }
+}

@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import Link from "next/link";
 
 export default function Jobs_Card({
@@ -7,11 +8,19 @@ export default function Jobs_Card({
   description,
   links = [], // Array de botones (cada uno con href, label, icon)
 }) {
+  // Si la imagen aún no existe o falla al cargar, se muestra el ícono de respaldo
+  const [imageError, setImageError] = useState(false);
+
   return (
     <div className="bg-[#252525] border border-[#d4a574] rounded-lg overflow-hidden hover:border-[#8b7355] transition-colors">
       <div className="h-40 bg-gradient-to-br from-gray-700 to-gray-800 flex items-center justify-center">
-        {image ? (
-          <img src={image} alt={title} className="w-full h-full object-cover" />
+        {image && !imageError ? (
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-full object-cover"
+            onError={() => setImageError(true)}
+          />
         ) : (
           <div className="text-[#d4a574] text-4xl">🧩</div> // fallback sin imagen
         )}

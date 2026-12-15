@@ -5,6 +5,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 // Importar JSONs fragmentados por sección - EN
 import homeEn from "@/locales/home/en.json";
 import educationEn from "@/locales/education/en.json";
+import blogEn from "@/locales/blog/en.json";
 import portfolioEn from "@/locales/portfolio/en.json";
 import projectsInServicesEn from "@/locales/projects-in-services/en.json";
 import commonEn from "@/locales/common/en.json";
@@ -12,6 +13,7 @@ import commonEn from "@/locales/common/en.json";
 // Importar JSONs fragmentados por sección - ES
 import homeEs from "@/locales/home/es.json";
 import educationEs from "@/locales/education/es.json";
+import blogEs from "@/locales/blog/es.json";
 import portfolioEs from "@/locales/portfolio/es.json";
 import projectsInServicesEs from "@/locales/projects-in-services/es.json";
 import commonEs from "@/locales/common/es.json";
@@ -22,6 +24,7 @@ const translations = {
     ...commonEn,
     ...homeEn,
     ...educationEn,
+    ...blogEn,
     ...portfolioEn,
     ...projectsInServicesEn,
   },
@@ -29,6 +32,7 @@ const translations = {
     ...commonEs,
     ...homeEs,
     ...educationEs,
+    ...blogEs,
     ...portfolioEs,
     ...projectsInServicesEs,
   },

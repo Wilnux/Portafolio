@@ -1,11 +1,12 @@
 {
   "home": {
     "greeting": "¡Hola!",
-    "description": "Desarrollador Fullstack & Especialista en Automatización soluciones digitales de alto rendimiento.",
+    "description": "Desarrollador Full Stack | ingeniero de automatización web e IA.",
     "education": "Educación",
     "portfolio": "Mi portafolio",
     "portfolioSubtitle": "Más información sobre mí",
     "projectsInServices": "Proyectos en Servicios",
-    "projectsSubtitle": "Proyectos en progreso para despliegue"
+    "projectsSubtitle": "Proyectos en progreso para despliegue",
+    "logbook": "Bitácora"
   }
 }

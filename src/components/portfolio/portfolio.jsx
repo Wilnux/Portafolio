@@ -7,8 +7,8 @@ export default function Portfolio() {
   return (
     <>
       <PageNavigation
-        currentPage="education"
-        showOnPages={["home", "services", "education"]}
+        currentPage="logbook"
+        showOnPages={["home", "services", "logbook"]}
       />
       <article className="relative z-10 container mx-auto px-4 py-12 max-w-5xl">
         <Description_Portfolio />

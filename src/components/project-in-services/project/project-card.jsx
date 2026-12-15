@@ -27,7 +27,7 @@ export default function Project_Card({
               <Link
                 key={i}
                 href={href}
-                target="_blank"
+                target={href.startsWith("http") ? "_blank" : undefined}
                 className="flex items-center gap-2 px-4 py-2 border-2 border-[#8b7355] bg-[#2a2a2a] text-[#e8e6e3] rounded-lg hover:bg-[#d4a574] hover:text-[#1a1a1a] transition-all duration-200 text-xs font-semibold"
               >
                 {Icon && <Icon className="w-5 h-5" />}

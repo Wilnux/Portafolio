@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt, FaBook } from "react-icons/fa";
 import Project_Card from "./project-card";
 import Jobs from "../jobs/jobs.jsx";
 import { useLanguage } from "@/context/LanguageContext";
@@ -16,9 +16,18 @@ export default function Project() {
   ];
 
   const projectLinks = [
-    [{ href: "https://github.com/Wilz0n/PortafolioV4", label: "GitHub", icon: FaGithub }],
-    [{ href: "https://github.com/Wilz0n/Idat-Examen-Final", label: "GitHub", icon: FaGithub }],
-    [{ href: "https://github.com/Wilz0n/test-nvim/tree/lazyvim", label: "GitHub", icon: FaGithub }],
+    [
+      { href: "https://github.com/Wilnux/PortafolioV4", label: "GitHub", icon: FaGithub },
+      { href: "/logbook/blog/first-portfolio", label: t.blog.title, icon: FaBook },
+    ],
+    [
+      { href: "https://github.com/Wilnux/Idat-Examen-Final", label: "GitHub", icon: FaGithub },
+      { href: "/logbook/blog/idat-ecommerce", label: t.blog.title, icon: FaBook },
+    ],
+    [
+      { href: "https://github.com/Wilnux/test-nvim/tree/lazyvim", label: "GitHub", icon: FaGithub },
+      { href: "/logbook/blog/neovim-lazyvim", label: t.blog.title, icon: FaBook },
+    ],
   ];
 
   return (

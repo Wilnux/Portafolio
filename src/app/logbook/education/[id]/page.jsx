@@ -17,7 +17,7 @@ export default function EducationPostPage({ params }) {
     return (
       <main className="container mx-auto px-4 py-16">
         <p className="text-neutral-200">{t.navigation.back}</p>
-        <Link href="/education" className="inline-block mt-6 underline text-neutral-300">
+        <Link href="/logbook" className="inline-block mt-6 underline text-neutral-300">
           ← {t.navigation.back}
         </Link>
       </main>
@@ -33,7 +33,7 @@ export default function EducationPostPage({ params }) {
   return (
     <main className="container mx-auto px-4 py-16">
       <div className="mb-8">
-        <Link href="/education" className="underline text-neutral-300">
+        <Link href="/logbook" className="underline text-neutral-300">
           ← {t.navigation.back}
         </Link>
       </div>

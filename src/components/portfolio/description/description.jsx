@@ -19,8 +19,8 @@ export default function Description_Portfolio() {
     <>
       <article className="flex flex-col items-center mt-10">
         <img
-          src="/img/profile-pixel.avif"
-          alt="discord-icon"
+          src="/img/J-B-C.avif"
+          alt="profile-photo"
           className="rounded-full aspect-square w-50 border-4 border-[#8b7355]"
         />
         <h1 className="text-center text-3xl mt-5">
@@ -44,7 +44,7 @@ export default function Description_Portfolio() {
           </Link>
 
           <Link
-            href="https://github.com/Wilz0n"
+            href="https://github.com/Wilnux"
             target="_blank"
             className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
           >
@@ -78,9 +78,13 @@ export default function Description_Portfolio() {
       </article>
 
       <article className="border-2 border-[#8b7355] bg-[#252525] rounded-lg p-6 mb-8 backdrop-blur mt-10">
-        <h1 className="">
-          {t.portfolio.description}
-        </h1>
+        <p>{t.portfolio.description}</p>
+        <Link
+          href="/logbook/blog/about-me"
+          className="inline-block mt-4 text-sm text-[#d4a574] hover:underline"
+        >
+          {t.portfolio.readMore} →
+        </Link>
       </article>
 
       <article className="grid md:grid-cols-2 gap-6 mb-10">
