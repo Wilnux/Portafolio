@@ -16,6 +16,7 @@ import {
   FaDatabase,
 } from "react-icons/fa";
 import { useLanguage } from "@/context/LanguageContext";
+import { Reveal, staggerDelay } from "@/components/animations";
 
 export default function Services() {
   const { t } = useLanguage();
@@ -33,14 +34,14 @@ export default function Services() {
       </div>
       <article className="space-y-8">
         <div className="grid md:grid-cols-2 gap-8 items-start ">
-          <div className="relative bg-white/5 border border-[#d4a574] rounded-lg overflow-hidden p-4 transform">
+          <Reveal variant="left" className="relative bg-white/5 border border-[#d4a574] rounded-lg overflow-hidden p-4">
             <img
               src="/img/project-in-services/services/code-time.avif"
               alt="code-time-custom-web"
               className="w-full h-full rounded"
             />
-          </div>
-          <div className="space-y-6">
+          </Reveal>
+          <Reveal variant="right" delay={120} className="space-y-6">
             <div className="border border-[#d4a574] rounded-lg p-6 bg-[#252525]">
               <h2 className="text-3xl font-bold text-[#d4a574] mb-4">
                 {t.services.section1.title}
@@ -58,10 +59,10 @@ export default function Services() {
                 {t.services.section1.tags.map((tag, index) => {
                   const Icon = section1Icons[index];
                   return (
-                    <div key={index} className="bg-[#252525] border border-[#d4a574] rounded-lg p-3 text-center transition-colors">
+                    <Reveal key={index} delay={staggerDelay(index, 100)} className="bg-[#252525] border border-[#d4a574] rounded-lg p-3 text-center transition-colors">
                       <Icon className="w-8 h-8 mx-auto mb-2 text-[#d4a574]" />
                       <p>{tag}</p>
-                    </div>
+                    </Reveal>
                   );
                 })}
               </div>
@@ -70,31 +71,31 @@ export default function Services() {
                 {t.services.section1.bottomTags.map((tag, index) => {
                   const Icon = section1BottomIcons[index];
                   return (
-                    <div key={index} className="bg-[#252525] border border-[#d4a574] rounded-lg p-4 text-center transition-colors">
+                    <Reveal key={index} delay={staggerDelay(index, 100, 400)} className="bg-[#252525] border border-[#d4a574] rounded-lg p-4 text-center transition-colors">
                       <Icon className="w-8 h-8 mx-auto mb-2 text-[#d4a574]" />
                       <p>{tag}</p>
-                    </div>
+                    </Reveal>
                   );
                 })}
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </article>
 
       {/* Second part of Services */}
       <article className="space-y-8">
         <div className="grid md:grid-cols-2 gap-8 items-start md:grid-flow-dense">
-          <div className="md:col-start-2">
-            <div className="relative bg-white/5 border border-[#d4a574] rounded-lg overflow-hidden p-4 transform">
+          <Reveal variant="right" className="md:col-start-2">
+            <div className="relative bg-white/5 border border-[#d4a574] rounded-lg overflow-hidden p-4">
               <img
                 src="/img/project-in-services/services/sketch.avif"
                 alt="sketch-cms-custom"
                 className="w-full h-full rounded"
               />
             </div>
-          </div>
-          <div className="space-y-6">
+          </Reveal>
+          <Reveal variant="left" delay={120} className="space-y-6">
             <div className="border border-[#d4a574] rounded-lg p-6 bg-[#252525]">
               <h2 className="text-3xl font-bold text-[#d4a574] mb-4">
                 {t.services.section2.title}
@@ -112,10 +113,10 @@ export default function Services() {
                 {t.services.section2.tags.map((tag, index) => {
                   const Icon = section2Icons[index];
                   return (
-                    <div key={index} className="bg-[#252525] border border-[#d4a574] rounded-lg p-3 text-center transition-colors">
+                    <Reveal key={index} delay={staggerDelay(index, 100)} className="bg-[#252525] border border-[#d4a574] rounded-lg p-3 text-center transition-colors">
                       <Icon className="w-8 h-8 mx-auto mb-2 text-[#d4a574]" />
                       <p>{tag}</p>
-                    </div>
+                    </Reveal>
                   );
                 })}
               </div>
@@ -124,15 +125,15 @@ export default function Services() {
                 {t.services.section2.bottomTags.map((tag, index) => {
                   const Icon = section2BottomIcons[index];
                   return (
-                    <div key={index} className="bg-[#252525] border border-[#d4a574] rounded-lg p-4 text-center transition-colors">
+                    <Reveal key={index} delay={staggerDelay(index, 100, 400)} className="bg-[#252525] border border-[#d4a574] rounded-lg p-4 text-center transition-colors">
                       <Icon className="w-8 h-8 mx-auto mb-2 text-[#d4a574]" />
                       <p>{tag}</p>
-                    </div>
+                    </Reveal>
                   );
                 })}
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </article>
     </>

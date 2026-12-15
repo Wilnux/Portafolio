@@ -1,0 +1,75 @@
+/* Cargador de transición entre páginas: "Cargando . . ." / "Loading . . ." */
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0a0a;
+  animation: loaderIn 200ms ease-out both;
+}
+
+/* Salida: se usa una animación (no una transición) porque la animación de
+   entrada deja fijada la opacidad en 1 y taparía cualquier transición */
+.leaving {
+  animation: loaderOut 900ms ease-in-out forwards;
+  pointer-events: none;
+}
+
+.leaving .text {
+  animation: textOut 600ms ease-in-out forwards;
+}
+
+@keyframes loaderIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes loaderOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes textOut {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(-12px); }
+}
+
+.text {
+  font-size: 1.75rem;
+  color: #e2e2e2;
+  letter-spacing: 0.05em;
+}
+
+.dots span {
+  display: inline-block;
+  margin-left: 0.35em;
+  color: #d4a574;
+  opacity: 0;
+}
+
+/* Los puntos aparecen uno tras otro: "." → ". ." → ". . ." y vuelve a empezar */
+.dots span:nth-child(1) { animation: dot1 1.2s steps(1) infinite; }
+.dots span:nth-child(2) { animation: dot2 1.2s steps(1) infinite; }
+.dots span:nth-child(3) { animation: dot3 1.2s steps(1) infinite; }
+
+@keyframes dot1 { 0% { opacity: 0; } 25%, 100% { opacity: 1; } }
+@keyframes dot2 { 0%, 25% { opacity: 0; } 50%, 100% { opacity: 1; } }
+@keyframes dot3 { 0%, 50% { opacity: 0; } 75%, 100% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .loader,
+  .leaving,
+  .leaving .text {
+    animation: none;
+  }
+  .leaving {
+    opacity: 0;
+  }
+  .dots span {
+    animation: none;
+    opacity: 1;
+  }
+}

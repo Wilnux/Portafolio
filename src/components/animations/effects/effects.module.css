@@ -1,0 +1,81 @@
+/* Efectos que se aplican como clase a elementos existentes.
+   Uso: import { effects } from "@/components/animations";
+        <main className={effects.homeStagger}> */
+
+/* --- homeStagger: los hijos aparecen uno tras otro al cargar (Home) --- */
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.homeStagger > * {
+  animation: cardIn 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--stagger-index, 0) * 140ms);
+}
+
+.homeStagger > *:nth-child(1) { --stagger-index: 0; }
+.homeStagger > *:nth-child(2) { --stagger-index: 1; }
+.homeStagger > *:nth-child(3) { --stagger-index: 2; }
+.homeStagger > *:nth-child(4) { --stagger-index: 3; }
+.homeStagger > *:nth-child(5) { --stagger-index: 4; }
+.homeStagger > *:nth-child(6) { --stagger-index: 5; }
+.homeStagger > *:nth-child(7) { --stagger-index: 6; }
+.homeStagger > *:nth-child(8) { --stagger-index: 7; }
+.homeStagger > *:nth-child(9) { --stagger-index: 8; }
+
+/* Mientras el cargador de transición está visible, espera */
+:global(html.is-page-loading) .homeStagger > * {
+  animation-play-state: paused;
+}
+
+/* --- hoverBounce: pequeño salto al pasar el mouse (íconos de redes) --- */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  35% { transform: translateY(-7px); }
+  60% { transform: translateY(0); }
+  80% { transform: translateY(-2px); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hoverBounce:hover {
+    animation: bounce 500ms ease-out;
+  }
+}
+
+/* --- cardHover: zoom de la imagen + brillo dorado del borde (tarjetas) --- */
+.cardHover {
+  transition: border-color 250ms ease, box-shadow 250ms ease;
+}
+
+.cardHover img {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cardHover:hover {
+    border-color: #d4a574;
+    box-shadow: 0 0 0 1px #d4a57466, 0 0 22px #d4a57433;
+  }
+  .cardHover:hover img {
+    transform: scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homeStagger > *,
+  .hoverBounce:hover {
+    animation: none;
+  }
+  .cardHover img {
+    transition: none;
+  }
+  .cardHover:hover img {
+    transform: none;
+  }
+}

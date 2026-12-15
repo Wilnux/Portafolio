@@ -5,6 +5,7 @@ import { FaGithub, FaExternalLinkAlt, FaBook } from "react-icons/fa";
 import Project_Card from "./project-card";
 import Jobs from "../jobs/jobs.jsx";
 import { useLanguage } from "@/context/LanguageContext";
+import { Reveal, staggerDelay } from "@/components/animations";
 
 export default function Project() {
   const { t } = useLanguage();
@@ -18,15 +19,15 @@ export default function Project() {
   const projectLinks = [
     [
       { href: "https://github.com/Wilnux/PortafolioV4", label: "GitHub", icon: FaGithub },
-      { href: "/logbook/blog/first-portfolio", label: t.blog.title, icon: FaBook },
+      { href: "/logbook/blog/first-portfolio?from=projects", label: t.blog.title, icon: FaBook },
     ],
     [
       { href: "https://github.com/Wilnux/Idat-Examen-Final", label: "GitHub", icon: FaGithub },
-      { href: "/logbook/blog/idat-ecommerce", label: t.blog.title, icon: FaBook },
+      { href: "/logbook/blog/idat-ecommerce?from=projects", label: t.blog.title, icon: FaBook },
     ],
     [
       { href: "https://github.com/Wilnux/test-nvim/tree/lazyvim", label: "GitHub", icon: FaGithub },
-      { href: "/logbook/blog/neovim-lazyvim", label: t.blog.title, icon: FaBook },
+      { href: "/logbook/blog/neovim-lazyvim?from=projects", label: t.blog.title, icon: FaBook },
     ],
   ];
 
@@ -58,20 +59,22 @@ export default function Project() {
         </div>
       </article>
 
-      <article className="space-y-8 pt-12">
+      {/* id="projects": ancla para volver aquí desde los posts del blog */}
+      <article id="projects" className="space-y-8 pt-12 scroll-mt-16">
         <h2 className="text-3xl font-bold text-center text-[#d4a574]">
           {t.projects.title}
         </h2>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {t.projects.items.map((item, index) => (
-            <Project_Card
-              key={index}
-              image={projectImages[index]}
-              title={item.title}
-              description={item.description}
-              links={projectLinks[index]}
-            />
+            <Reveal key={index} delay={staggerDelay(index % 3)}>
+              <Project_Card
+                image={projectImages[index]}
+                title={item.title}
+                description={item.description}
+                links={projectLinks[index]}
+              />
+            </Reveal>
           ))}
         </div>
         <Jobs/>

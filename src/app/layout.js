@@ -2,6 +2,7 @@ import { Geist, Geist_Mono, Pixelify_Sans } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import LanguageSwitcher from "@/components/language-switcher/LanguageSwitcher";
+import { LanguageGlitch, PageTransition } from "@/components/animations";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,13 +31,24 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* Marca que hay JavaScript antes de pintar: las animaciones de aparición
+            solo ocultan contenido si esta clase existe */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${pixelify.variable} antialiased`}
       >
         <LanguageProvider>
           {children}
           <LanguageSwitcher />
+          <PageTransition />
+          <LanguageGlitch />
         </LanguageProvider>
       </body>
     </html>

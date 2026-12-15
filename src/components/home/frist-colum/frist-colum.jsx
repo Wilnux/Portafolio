@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import FlipAvatar from "@/components/flip-avatar/flip-avatar";
+import { FlipAvatar } from "@/components/animations";
 
 function Frist_colum() {
   const { t } = useLanguage();

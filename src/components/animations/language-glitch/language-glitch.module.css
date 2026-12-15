@@ -1,0 +1,48 @@
+/* Glitch RGB al cambiar de idioma: los textos se separan en una sombra roja y
+   otra cian que saltan de lado a lado, como interferencia de pantalla.
+   Se aplica al <body>: text-shadow se hereda, así que llega a todos los textos. */
+
+.glitch {
+  animation: rgbSplit 320ms steps(1, end) both;
+}
+
+/* Los elementos con transition-all (botones, íconos) suavizarían la sombra
+   heredada y el glitch casi no se vería: durante el efecto no hay transición */
+.glitch [class*="transition-all"] {
+  transition-property: none;
+}
+
+/* El navegador pone text-shadow: none a los botones por defecto: aquí heredan */
+.glitch :is(button, input, select, textarea) {
+  text-shadow: inherit;
+}
+
+@keyframes rgbSplit {
+  0% {
+    text-shadow: 3px 0 rgba(255, 0, 64, 0.85), -3px 0 rgba(0, 229, 255, 0.85);
+  }
+  15% {
+    text-shadow: -4px 1px rgba(255, 0, 64, 0.85), 4px -1px rgba(0, 229, 255, 0.85);
+  }
+  30% {
+    text-shadow: 2px -1px rgba(255, 0, 64, 0.8), -2px 1px rgba(0, 229, 255, 0.8);
+  }
+  45% {
+    text-shadow: -3px 0 rgba(255, 0, 64, 0.75), 3px 0 rgba(0, 229, 255, 0.75);
+  }
+  60% {
+    text-shadow: 1px 1px rgba(255, 0, 64, 0.6), -1px -1px rgba(0, 229, 255, 0.6);
+  }
+  80% {
+    text-shadow: -1px 0 rgba(255, 0, 64, 0.35), 1px 0 rgba(0, 229, 255, 0.35);
+  }
+  100% {
+    text-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glitch {
+    animation: none;
+  }
+}

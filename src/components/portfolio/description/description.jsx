@@ -11,6 +11,7 @@ import {
 } from "react-icons/fa";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import { Enter, FlipAvatar, effects, staggerDelay } from "@/components/animations";
 
 export default function Description_Portfolio() {
   const { t } = useLanguage();
@@ -18,62 +19,72 @@ export default function Description_Portfolio() {
   return (
     <>
       <article className="flex flex-col items-center mt-10">
-        <img
-          src="/img/J-B-C.avif"
-          alt="profile-photo"
-          className="rounded-full aspect-square w-50 border-4 border-[#8b7355]"
-        />
-        <h1 className="text-center text-3xl mt-5">
+        <Enter>
+          <FlipAvatar className="aspect-square w-50" />
+        </Enter>
+        <Enter as="h1" delay={180} className="text-center text-3xl mt-5">
           {t.portfolio.title}
-        </h1>
+        </Enter>
         <div className="flex gap-3 mt-6 group">
-          <Link
-            href="mailto:fishas02@gmail.com"
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaEnvelope className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(0, 90, 360)}>
+            <Link
+              href="mailto:fishas02@gmail.com"
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaEnvelope className="w-6 h-6" />
+            </Link>
+          </Enter>
 
-          <Link
-            href="https://www.instagram.com/wils0nnn/"
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaInstagram className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(1, 90, 360)}>
+            <Link
+              href="https://www.instagram.com/wils0nnn/"
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaInstagram className="w-6 h-6" />
+            </Link>
+          </Enter>
 
-          <Link
-            href="https://github.com/Wilnux"
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaGithub className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(2, 90, 360)}>
+            <Link
+              href="https://github.com/Wilnux"
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaGithub className="w-6 h-6" />
+            </Link>
+          </Enter>
 
-          <Link
-            href="https://www.linkedin.com/in/javier-bernal-913133256/"
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaLinkedin className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(3, 90, 360)}>
+            <Link
+              href="https://www.linkedin.com/in/javier-bernal-913133256/"
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaLinkedin className="w-6 h-6" />
+            </Link>
+          </Enter>
 
-          <Link
-            href="https://discord.gg/BgUQcN9dzU"
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaDiscord className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(4, 90, 360)}>
+            <Link
+              href="https://discord.gg/BgUQcN9dzU"
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaDiscord className="w-6 h-6" />
+            </Link>
+          </Enter>
 
-          <Link
-            href={t.portfolio.cvLink}
-            target="_blank"
-            className="w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200"
-          >
-            <FaBriefcase className="w-6 h-6" />
-          </Link>
+          <Enter as="span" delay={staggerDelay(5, 90, 360)}>
+            <Link
+              href={t.portfolio.cvLink}
+              target="_blank"
+              className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
+            >
+              <FaBriefcase className="w-6 h-6" />
+            </Link>
+          </Enter>
         </div>
       </article>
 

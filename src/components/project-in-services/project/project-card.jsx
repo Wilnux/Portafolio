@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { effects } from "@/components/animations";
 
 export default function Project_Card({
   image,
@@ -8,8 +9,8 @@ export default function Project_Card({
   links = [],
 }) {
   return (
-    <div className="bg-[#252525] border border-[#d4a574] rounded-lg overflow-hidden hover:border-[#8b7355] transition-colors">
-      <div className="h-40 bg-gradient-to-br from-gray-700 to-gray-800 flex items-center justify-center">
+    <div className={`bg-[#252525] border border-[#d4a574] rounded-lg overflow-hidden ${effects.cardHover}`}>
+      <div className="h-40 overflow-hidden bg-gradient-to-br from-gray-700 to-gray-800 flex items-center justify-center">
         {image ? (
           <img src={image} alt={title} className="w-full h-full object-cover" />
         ) : (

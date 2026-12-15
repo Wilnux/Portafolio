@@ -2,9 +2,10 @@
 
 import React from "react";
 import { PageNavigation } from "../page-navigation/page-navigation";
-import Education from "../education/education";
-import Blog from "../blog/blog";
+import Education from "./education/education";
+import Blog from "./blog/blog";
 import { useLanguage } from "@/context/LanguageContext";
+import { Typewriter } from "@/components/animations";
 
 // Página Logbook / Bitácora: Education arriba, Blog abajo
 export default function Logbook() {
@@ -18,7 +19,9 @@ export default function Logbook() {
       />
 
       <article>
-        <h1 className="text-4xl md:text-5xl text-center mt-15">{t.home.logbook}</h1>
+        <h1 className="text-4xl md:text-5xl text-center mt-15">
+          <Typewriter text={t.home.logbook} />
+        </h1>
       </article>
 
       <main className="container mx-auto px-4 py-16">

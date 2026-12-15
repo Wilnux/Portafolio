@@ -1,0 +1,37 @@
+/* Texto que se escribe letra por letra con cursor parpadeante */
+
+.typewriter {
+  display: inline-grid;
+}
+
+/* El texto completo invisible y el texto escrito ocupan la misma celda:
+   así se reserva el ancho final y nada se mueve mientras escribe */
+.ghost,
+.typed {
+  grid-area: 1 / 1;
+  text-align: left;
+}
+
+.ghost {
+  visibility: hidden;
+}
+
+.caret {
+  display: inline-block;
+  width: 0.12em;
+  height: 0.9em;
+  margin-left: 0.08em;
+  vertical-align: -0.05em;
+  background: #d4a574;
+  animation: caretBlink 900ms steps(1) infinite;
+}
+
+@keyframes caretBlink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    animation: none;
+  }
+}
