@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
+import { Enter, staggerDelay } from "@/components/animations";
 
 export default function EducationTemplate({ post }) {
   const { t } = useLanguage();
@@ -19,7 +20,7 @@ export default function EducationTemplate({ post }) {
   return (
     <article className="w-full max-w-4xl mx-auto">
       {/* Header */}
-      <header className="mb-8">
+      <Enter as="header" className="mb-8">
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-100">
           {title}
         </h2>
@@ -33,20 +34,25 @@ export default function EducationTemplate({ post }) {
         </div>
 
         <div className="mt-6 h-px w-full bg-neutral-800" />
-      </header>
+      </Enter>
 
       {/* Body text */}
       <div className="space-y-6 leading-relaxed text-neutral-200">
         {paragraphs.map((p, idx) => (
-          <p key={idx} className="text-[15px] sm:text-base">
+          <Enter
+            as="p"
+            key={idx}
+            delay={staggerDelay(Math.min(idx, 6), 120, 200)}
+            className="text-[15px] sm:text-base"
+          >
             {p}
-          </p>
+          </Enter>
         ))}
       </div>
 
       {/* Certificates mosaic */}
       {Array.isArray(certificates) && certificates.length > 0 && (
-        <div className="mt-12">
+        <Enter delay={450} className="mt-12">
           <div className="mb-4 flex items-center gap-3">
             <h3 className="text-lg font-semibold text-neutral-100">
               {t.education.certificates}
@@ -100,7 +106,7 @@ export default function EducationTemplate({ post }) {
               );
             })}
           </div>
-        </div>
+        </Enter>
       )}
     </article>
   );

@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import { FlipAvatar } from "@/components/animations";
 
 function Frist_colum() {
   const { t } = useLanguage();
@@ -11,11 +12,7 @@ function Frist_colum() {
     <>
       <article className="group text-[#E2E2E2] min-h-[200px] blur-effect border-2 border-[#8b7355] rounded-[24px] bg-[#252525] relative h-full circle col-span-5">
         <div className="px-8 py-4 flex gap-x-4 items-center justify-center h-full">
-          <img
-            src="/img/J-B-C.avif"
-            alt="profile-photo"
-            className="rounded-full aspect-square w-35 border-4 border-[#8b7355]"
-          />
+          <FlipAvatar className="aspect-square w-35" />
           <div>
             <div className="flex flex-row items-center gap-x-2">
               <h2 className="text-4xl font-bold">{t.home.greeting}</h2>

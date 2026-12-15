@@ -3,6 +3,7 @@
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import Jobs_Card from "./jobs-card.jsx";
 import { useLanguage } from "@/context/LanguageContext";
+import { Reveal, staggerDelay } from "@/components/animations";
 
 export default function Jobs() {
   const { t } = useLanguage();
@@ -45,13 +46,14 @@ export default function Jobs() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {t.jobs.items.map((item, index) => (
-            <Jobs_Card
-              key={index}
-              image={jobImages[index]}
-              title={item.title}
-              description={item.description}
-              links={jobLinks[index]}
-            />
+            <Reveal key={index} delay={staggerDelay(index % 3)}>
+              <Jobs_Card
+                image={jobImages[index]}
+                title={item.title}
+                description={item.description}
+                links={jobLinks[index]}
+              />
+            </Reveal>
           ))}
         </div>
       </article>

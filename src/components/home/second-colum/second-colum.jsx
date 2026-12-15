@@ -26,7 +26,7 @@ function Second_colum() {
           </div>
           <div className="relative group z-20 flex h-full items-end">
             <div className="flex gap-x-2 items-center">
-              <h2 className="text-4xl font-bold">Wilson</h2>
+              <h2 className="text-4xl font-bold">Wilnux</h2>
               <div className="text-[#E2E2E2] stroke-[#0F0512] group-hover:stroke-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform pt-2">
                 <svg
                   width="24"
