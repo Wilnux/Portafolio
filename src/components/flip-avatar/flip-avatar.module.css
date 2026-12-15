@@ -1,0 +1,58 @@
+/* Contenedor con perspectiva para el giro 3D */
+.avatar {
+  perspective: 800px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border-radius: 9999px;
+  outline: none;
+}
+
+.avatar:focus-visible {
+  box-shadow: 0 0 0 3px #d4a574;
+}
+
+/* Elemento que gira como una moneda */
+.coin {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* En computadora (dispositivos con mouse) gira al pasar el mouse */
+@media (hover: hover) and (pointer: fine) {
+  .avatar:hover .coin {
+    transform: rotateY(180deg);
+  }
+}
+
+/* En celular gira al tocar; con teclado, con Enter o Espacio */
+.flipped .coin {
+  transform: rotateY(180deg);
+}
+
+/* Ambas caras de la moneda */
+.face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  border: 4px solid #8b7355;
+  object-fit: cover;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.back {
+  transform: rotateY(180deg);
+  image-rendering: pixelated;
+}
+
+/* Si el usuario prefiere menos movimiento, cambia de foto sin girar */
+@media (prefers-reduced-motion: reduce) {
+  .coin {
+    transition: none;
+  }
+}
