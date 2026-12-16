@@ -53,10 +53,14 @@ function waitForImages(maxWait) {
 
 // Fundido de entrada de la página completa. Solo opacidad: un transform en un
 // contenedor movería los elementos fijos (botón "Back", selector de idioma).
+// Los elementos con data-no-page-fade se excluyen: la animación forzaría su
+// opacidad a 1 y, por ejemplo, haría visible el menú móvil aunque esté cerrado.
 function fadeInPage() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   document
-    .querySelectorAll('body > main, body > div:not([role="status"])')
+    .querySelectorAll(
+      'body > main, body > div:not([role="status"]):not([data-no-page-fade])'
+    )
     .forEach((el) =>
       el.animate([{ opacity: 0 }, { opacity: 1 }], {
         duration: PAGE_FADE_IN_MS,
