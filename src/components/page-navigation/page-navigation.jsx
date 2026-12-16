@@ -71,8 +71,9 @@ export function PageNavigation({
         />
       )}
 
-      {/* Mobile menu */}
+      {/* Mobile menu (excluido del fundido de página para que no aparezca solo) */}
       <div
+        data-no-page-fade
         className={`md:hidden fixed top-20 right-6 z-40 bg-[#252525] border border-[#3a3a3a] rounded-lg overflow-hidden transition-all duration-300 ${
           isMenuOpen
             ? "opacity-100 translate-y-0"
