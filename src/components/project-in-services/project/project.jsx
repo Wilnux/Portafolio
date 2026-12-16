@@ -14,6 +14,8 @@ export default function Project() {
     "/img/project-in-services/project/project-frist-portfolio.avif",
     "/img/project-in-services/project/project-idat.avif",
     "/img/project-in-services/project/project-lazy-vim.avif",
+    "/img/project-in-services/project/RMPC.avif",
+    "/img/project-in-services/project/Life-Tracker.avif",
   ];
 
   const projectLinks = [
@@ -28,6 +30,14 @@ export default function Project() {
     [
       { href: "https://github.com/Wilnux/test-nvim/tree/lazyvim", label: "GitHub", icon: FaGithub },
       { href: "/logbook/blog/neovim-lazyvim?from=projects", label: t.blog.title, icon: FaBook },
+    ],
+    [
+      { href: "https://github.com/Wilnux/RMPC", label: "GitHub", icon: FaGithub },
+      { href: "/logbook/blog/rmpc?from=projects", label: t.blog.title, icon: FaBook },
+    ],
+    [
+      { href: "https://github.com/Wilnux/Mejora-Personal", label: "GitHub", icon: FaGithub },
+      { href: "/logbook/blog/life-tracker?from=projects", label: t.blog.title, icon: FaBook },
     ],
   ];
 

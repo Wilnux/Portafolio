@@ -51,6 +51,14 @@
       {
         "title": "Config-Neovim (Lazyvim)",
         "description": "Personal configuration of Neovim along with Lazy-vim and various configurations according to one's needs."
+      },
+      {
+        "title": "RMPC",
+        "description": "Personal guide and configuration for RMPC, a terminal music manager powered by MPD, with simplified installation steps and a custom theme."
+      },
+      {
+        "title": "LifeTracker",
+        "description": "Open source personal growth project to manage habits and expenses, with a customizable design, your own page and your own database."
       }
     ]
   },
@@ -100,6 +108,10 @@
       {
         "title": "UkiyoSteel",
         "description": "Third-party page for the main site (Identimax); built using AI (Claude) and designed with (https://stitch.withgoogle.com)."
+      },
+      {
+        "title": "Gustavo's Portfolio",
+        "description": "Portfolio for an E-learning Multimedia designer, built to showcase their designs, interactive courses and projects made with Articulate 360 (Storyline, Rise) and H5P."
       }
     ]
   }

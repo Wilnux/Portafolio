@@ -51,6 +51,14 @@
       {
         "title": "Config-Neovim (Lazyvim)",
         "description": "Configuración personal de Neovim junto con Lazy-vim y varias configuraciones según las necesidades propias."
+      },
+      {
+        "title": "RMPC",
+        "description": "Guía y configuración personal de RMPC, un gestor de música para la terminal con MPD, con pasos de instalación simplificados y un tema propio."
+      },
+      {
+        "title": "LifeTracker",
+        "description": "Proyecto open source de mejora personal para gestionar hábitos y gastos, con diseño personalizable, página propia y base de datos propia."
       }
     ]
   },
@@ -100,6 +108,10 @@
       {
         "title": "UkiyoSteel",
         "description": "Página de terceros para la principal (Identimax) misma construccion con IA (Construido con Claude) y diseño con (https://stitch.withgoogle.com)."
+      },
+      {
+        "title": "Portafolio Gustavo",
+        "description": "Portafolio para un diseñador E-learning Multimedia, pensado para mostrar sus diseños, cursos interactivos y proyectos creados con Articulate 360 (Storyline, Rise) y H5P."
       }
     ]
   }

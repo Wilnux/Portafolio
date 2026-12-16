@@ -21,6 +21,7 @@ export default function Jobs() {
     "/img/project-in-services/jobs/Job-WB.avif",
     "/img/project-in-services/jobs/Job-Identimax.avif",
     "/img/project-in-services/jobs/Job-UkiyoSteel.avif",
+    "/img/project-in-services/jobs/Job-Gustavo.avif",
   ];
 
   const jobLinks = [
@@ -35,6 +36,7 @@ export default function Jobs() {
     [{ href: "https://worldbinary.pro/", label: "View", icon: FaExternalLinkAlt }],
     [{ href: "https://identimax.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
     [{ href: "https://ukiyo-steel-six.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
+    [{ href: "https://portafoliogustavo.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
   ];
 
   return (
