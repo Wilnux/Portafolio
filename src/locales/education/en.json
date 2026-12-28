@@ -19,6 +19,12 @@
         "title": "Platzi",
         "description": "It was within Platzi that I acquired the basic knowledge which now allows me to face most of the challenges I have every day in this case. Platzi was the beginning of my journey to learn about the entire world of computing."
       },
+      "ibm": {
+        "date": "Dec 22, 2026",
+        "status": "Finalized",
+        "title": "IBM",
+        "description": "IBM certificate in Docker fundamentals for developers: Docker Essentials: A Developer Introduction."
+      },
       "cibertec": {
         "date": "Mayo 10, 2026",
         "status": "I keep improving",
@@ -38,7 +44,7 @@
         "date": "Dec 20, 2025, 12:23 PM",
         "language": "English",
         "description": "My experience at Idat",
-        "content": "I completed a course at Idat specializing in Front-end development, learning different frameworks and current practices used by companies to improve performance."
+        "content": "I completed a course at Idat specializing in Front-end development, learning different frameworks and current practices used by companies to improve performance.\n\nFinal project of the specialization (July 2024): an online food e-commerce built in React, with a category menu, a shopping cart and user sign-up. I built it as a team together with Kevin Gallego Gonzales."
       },
       "platzi": {
         "title": "Platzi Journey",
@@ -46,6 +52,13 @@
         "language": "English",
         "description": "My learning experience at Platzi",
         "content": "It was within Platzi that I acquired the basic knowledge which now allows me to face most of the challenges I have every day in this case. Platzi was the beginning of my journey to learn about the entire world of computing."
+      },
+      "ibm": {
+        "title": "IBM",
+        "date": "Dec 22, 2026",
+        "language": "English",
+        "description": "Docker Essentials: A Developer Introduction",
+        "content": "I completed Docker Essentials: A Developer Introduction, an introduction to Docker for developers issued by IBM on December 22, 2026.\n\nYou can open the certificate below; it includes the Credly verification link."
       },
       "cibertec": {
         "title": "Cibertec",

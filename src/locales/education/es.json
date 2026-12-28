@@ -19,6 +19,12 @@
         "title": "Platzi",
         "description": "Fue dentro de Platzi donde adquirí los conocimientos básicos que ahora me permiten enfrentar la mayoría de los desafíos que tengo cada día. Platzi fue el inicio de mi camino para aprender sobre todo el mundo de la informática."
       },
+      "ibm": {
+        "date": "Dic 22, 2026",
+        "status": "Finalizado",
+        "title": "IBM",
+        "description": "Certificado de IBM en fundamentos de Docker para desarrolladores: Docker Essentials: A Developer Introduction."
+      },
       "cibertec": {
         "date": "Mayo 10, 2026",
         "status": "Proceso",
@@ -38,7 +44,7 @@
         "date": "Dic 20, 2025, 12:23 PM",
         "language": "Español",
         "description": "Mi experiencia en Idat",
-        "content": "Completé un curso en Idat especializándome en desarrollo Front-end, aprendiendo diferentes frameworks y prácticas actuales utilizadas por empresas para mejorar el rendimiento."
+        "content": "Completé un curso en Idat especializándome en desarrollo Front-end, aprendiendo diferentes frameworks y prácticas actuales utilizadas por empresas para mejorar el rendimiento.\n\nProyecto final de la especialización (julio de 2024): un e-commerce de comida en línea desarrollado en React, con menú por categorías, carrito de compras y registro de usuarios. Lo trabajé en equipo junto a Kevin Gallego Gonzales."
       },
       "platzi": {
         "title": "Mi camino en Platzi",
@@ -46,6 +52,13 @@
         "language": "Español",
         "description": "Mi experiencia de aprendizaje en Platzi",
         "content": "Fue dentro de Platzi donde adquirí los conocimientos básicos que ahora me permiten enfrentar la mayoría de los desafíos que tengo cada día. Platzi fue el inicio de mi camino para aprender sobre todo el mundo de la informática."
+      },
+      "ibm": {
+        "title": "IBM",
+        "date": "Dic 22, 2026",
+        "language": "Español",
+        "description": "Docker Essentials: A Developer Introduction",
+        "content": "Completé el curso Docker Essentials: A Developer Introduction, una introducción a Docker para desarrolladores emitida por IBM el 22 de diciembre de 2026.\n\nPuedes abrir el certificado aquí abajo; incluye el enlace de verificación en Credly."
       },
       "cibertec": {
         "title": "Cibertec",

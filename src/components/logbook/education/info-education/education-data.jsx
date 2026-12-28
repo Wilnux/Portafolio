@@ -20,6 +20,11 @@ export const educationData = {
       { id: 11, title: "Certificate 11", type: "pdf", preview: "/img/education/platzi/cert-react.js-router.png", file: "/documents/education/platzi/diploma-react-router.pdf"},
     ],
   },
+  IBM: {
+    certificates: [
+      { id: 1, title: "Docker Essentials: A Developer Introduction", type: "pdf", preview: "/img/education/ibm/cert-docker-essentials.png", file: "/documents/education/ibm/IBMDesign20261222-21-amz37f.pdf"},
+    ],
+  },
   Cibertec: {
     certificates: [],
   },
