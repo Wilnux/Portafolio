@@ -58,7 +58,7 @@ export default function Description_Portfolio() {
 
           <Enter as="span" delay={staggerDelay(3, 90, 360)}>
             <Link
-              href="https://www.linkedin.com/in/javier-bernal-913133256/"
+              href="https://www.linkedin.com/in/javierbernal-dev/"
               target="_blank"
               className={`${effects.hoverBounce} w-12 h-12 flex items-center justify-center border-2 border-[#8b7355] rounded-lg bg-[#2a2a2a] text-[#a8b5a0] hover:bg-[#d4a574] hover:text-[#1a1a1a] hover:border-[#d4a574] transition-all duration-200`}
             >

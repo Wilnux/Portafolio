@@ -34,6 +34,16 @@ export default function Description_Blog_Education() {
 
           <Reveal delay={staggerDelay(2)}>
             <ProjectCard
+              href="/logbook/education/IBM"
+              date={t.education.cards.ibm.date}
+              status={t.education.cards.ibm.status}
+              title={t.education.cards.ibm.title}
+              description={t.education.cards.ibm.description}
+            />
+          </Reveal>
+
+          <Reveal delay={staggerDelay(3)}>
+            <ProjectCard
               href="/logbook/education/Cibertec"
               date={t.education.cards.cibertec.date}
               status={t.education.cards.cibertec.status}
@@ -41,7 +51,7 @@ export default function Description_Blog_Education() {
               description={t.education.cards.cibertec.description}
             />
           </Reveal>
-          <Reveal delay={staggerDelay(3)}>
+          <Reveal delay={staggerDelay(4)}>
             <ProjectCard
               href="/logbook/education/Coursera"
               date={t.education.cards.coursera.date}

@@ -10,14 +10,14 @@ export default function Jobs() {
 
   // El orden debe coincidir con jobs.items en src/locales/projects-in-services/{en,es}.json
   const jobImages = [
-    "/img/project-in-services/jobs/Perspectalatam.avif",
+    "/img/project-in-services/jobs/Job-Orgaanika.avif",
     "/img/project-in-services/jobs/Aula-Perspectalatam.avif",
     "/img/project-in-services/jobs/Cuevacorporacion.avif",
+    "/img/project-in-services/jobs/Perspectalatam.avif",
     "/img/project-in-services/jobs/Job-Mined-World.avif",
     "/img/project-in-services/jobs/Job-GV.avif",
     "/img/project-in-services/jobs/Job-FWP.avif",
     "/img/project-in-services/jobs/Job-Equipo-Gen.avif",
-    "/img/project-in-services/jobs/Job-Orgaanika.avif",
     "/img/project-in-services/jobs/Job-WB.avif",
     "/img/project-in-services/jobs/Job-Identimax.avif",
     "/img/project-in-services/jobs/Job-UkiyoSteel.avif",
@@ -25,18 +25,18 @@ export default function Jobs() {
   ];
 
   const jobLinks = [
-    [{ href: "https://perspectalatam.com/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://aula.perspectalatam.com/aula-login/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://cuevacorporacion.com/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://mined.world/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://gianvictorcueva.com/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://futureworldproducts.com/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://equipogen.com/inicio", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://us.orgaanika.com/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://worldbinary.pro/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://identimax.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://ukiyo-steel-six.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
-    [{ href: "https://portafoliogustavo.vercel.app/", label: "View", icon: FaExternalLinkAlt }],
+    [{ href: "https://us.orgaanika.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://aula.perspectalatam.com/aula-login/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://cuevacorporacion.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://perspectalatam.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://mined.world/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://gianvictorcueva.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://futureworldproducts.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://equipogen.com/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://worldbinary.pro/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://identimax.vercel.app/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://ukiyo-steel-six.vercel.app/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
+    [{ href: "https://portafoliogustavo.vercel.app/", label: t.jobs.viewButton, icon: FaExternalLinkAlt }],
   ];
 
   return (

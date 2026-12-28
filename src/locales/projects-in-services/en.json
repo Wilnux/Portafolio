@@ -36,7 +36,7 @@
     "contactTitle": "Do you have any other questions?",
     "contactDescription": "If you have any issues with web development, software maintenance, systems programming, or any software-related query, please feel free to contact me so we can discuss your problem. I've also included my CV, which showcases the experience I've gained over time.",
     "emailButton": "📧 Email me",
-    "portfolioButton": "💼 Portfolio",
+    "portfolioButton": "💼 View CV",
     "cvLink": "/documents/Javier-Bernal-Acosta-EN.pdf",
     "title": "Project",
     "items": [
@@ -45,8 +45,8 @@
         "description": "First portfolio created to demonstrate my web development skills."
       },
       {
-        "title": "Ecomerce",
-        "description": "Ecommerce website created for a high school project to test skills in React.js."
+        "title": "E-commerce",
+        "description": "Final project of the Front-End Development specialization at Idat (July 2024): an e-commerce site built in React.js."
       },
       {
         "title": "Config-Neovim (Lazyvim)",
@@ -64,18 +64,23 @@
   },
   "jobs": {
     "title": "Jobs",
+    "viewButton": "View site",
     "items": [
       {
-        "title": "Perspecta",
-        "description": "Website for Perspecta, a professional specialization platform for industrial engineering (civil & structural, piping, static equipment, machinery and asset integrity), developed in WordPress."
+        "title": "Orgaanika",
+        "description": "Coffee e-commerce in the USA. I led the migration from a custom WordPress to Elementor, including users, sales and comments, and built custom plugins and APIs integrated with Shopify for an exclusive purchase flow."
       },
       {
         "title": "Perspecta - Virtual Classroom",
-        "description": "Virtual classroom for Perspecta students: login, registration with admin approval, recorded classes, downloadable materials and progress tracking, developed in WordPress with a custom theme."
+        "description": "Virtual classroom for Perspecta students with a custom WordPress theme: login, registration with admin approval, recorded classes, downloadable materials and progress tracking."
       },
       {
         "title": "La Cueva Corporación",
-        "description": "Corporate website for La Cueva Corporación developed and configured in WordPress, including landing pages, WooCommerce, custom plugins and pages for live streaming."
+        "description": "Corporate sites and landing pages with headless WordPress, Next.js and React. Includes WooCommerce, custom plugins, live streaming and automated user registration with n8n on Docker."
+      },
+      {
+        "title": "Perspecta",
+        "description": "Website for Perspecta, a professional specialization platform for industrial engineering (civil & structural, piping, static equipment, machinery and asset integrity), developed in WordPress."
       },
       {
         "title": "Mined-World",
@@ -92,10 +97,6 @@
       {
         "title": "Equipo-gen",
         "description": "Website for **Equipo GEN** showcasing a community that offers training, mentorship, and tools for entrepreneurship, network marketing, and personal development."
-      },
-      {
-        "title": "Orgaanika",
-        "description": "WordPress-developed ecommerce platform for selling coffee in the USA."
       },
       {
         "title": "Worldbinary",
