@@ -40,23 +40,32 @@ const translations = {
 
 const LanguageContext = createContext();
 
+// Guarda solo el idioma elegido con el botón. No se reutiliza la clave anterior
+// ("language") porque guardaba "en" en cada visita aunque nadie lo eligiera.
+const STORAGE_KEY = "language-choice";
+
+// Idioma elegido por el visitante; si no hay, inglés solo con el navegador en inglés
+function getInitialLanguage() {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved && translations[saved]) return saved;
+  return navigator.language?.toLowerCase().startsWith("en") ? "en" : "es";
+}
+
 export function LanguageProvider({ children }) {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("es");
 
   useEffect(() => {
-    const saved = localStorage.getItem("language");
-    if (saved && translations[saved]) {
-      setLanguage(saved);
-    }
+    setLanguage(getInitialLanguage());
   }, []);
 
   useEffect(() => {
-    localStorage.setItem("language", language);
     document.documentElement.lang = language;
   }, [language]);
 
   const toggleLanguage = () => {
-    setLanguage((prev) => (prev === "en" ? "es" : "en"));
+    const next = language === "en" ? "es" : "en";
+    localStorage.setItem(STORAGE_KEY, next);
+    setLanguage(next);
   };
 
   const t = translations[language];

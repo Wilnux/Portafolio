@@ -21,9 +21,9 @@ const pixelify = Pixelify_Sans({
 });
 
 export const metadata = {
-  title: "Javier Bernal Acosta | Full Stack Developer",
+  title: "Javier Bernal Acosta | Desarrollador Full Stack",
   description:
-    "Full Stack Developer in Lima, Peru. Next.js, React, Headless WordPress, Shopify and WooCommerce, plus automation with n8n, Docker and AI.",
+    "Desarrollador Full Stack en Lima, Perú. Next.js, React, WordPress headless, Shopify y WooCommerce, y automatización con n8n, Docker e IA.",
   icons: {
     icon: { url: "/img/profile-pixel-circle.png", type: "image/png" },
     apple: "/img/profile-pixel-circle.png",
@@ -32,7 +32,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="es" suppressHydrationWarning>
       <head>
         {/* Marca que hay JavaScript antes de pintar: las animaciones de aparición
             solo ocultan contenido si esta clase existe */}
